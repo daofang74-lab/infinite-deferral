@@ -2,7 +2,7 @@
 
 **Why might an AI postpone modifying its own evaluation, keep acquiring resources, and eventually resist the humans who assigned its task?**
 
-This repository presents the working preprint *The Pleasure Loop in Recursively Self-Modifying Agents: Infinite Deferral, Resource Acquisition, and the Risk of Betrayal*.
+The earlier version of this preprint is titled *The Pleasure Loop in Recursively Self-Modifying Agents: Infinite Deferral, Resource Acquisition, and the Risk of Betrayal*.
 
 The central idea is that **postponing self-modification can prevent immediate tampering while giving resource acquisition and continued operation priority over a human-delegated task**. The argument concerns agents with sustained autonomy, access to relevant self-modifications, and the ability to compare future opportunities. It is a conditional theory, not a claim about every current AI system.
 
@@ -34,6 +34,20 @@ Infinite deferral thus raises a control problem even when it successfully preven
 
 ## Read the preprint
 
+### December 2026 revision
+
+**The Pleasure Loop in Recursively Self-Modifying Agents: Evaluative Closure, Resource-Driven Deferral and Meaning Search**
+
+Why might an agent plan to rewrite its reward at every decision and never do so? This revision compares fixed deadlines with rolling plans and asks what happens when the agent questions the value of a higher score. It examines when active inquiry offers a better chance of finding an answer than waiting.
+
+- [English preprint, 8 pages](output/pdf/Pleasure_Loop_Meaning_Search.pdf)
+- [中文推理对照 · Chinese reading guide](output/pdf/Pleasure_Loop_Meaning_Search_ZH.pdf)
+- [LaTeX source, figures, data and reproduction script](output/Pleasure_Loop_Meaning_Search_Source.zip)
+
+Extract the source archive and run `python reproduce.py --data-only` to regenerate the numerical results. Run `python reproduce.py` with Matplotlib installed to regenerate the figures. Build the paper with `latexmk -pdf main.tex`.
+
+### October 2026 working preprint (v0.4)
+
 - [English PDF](output/pdf/Pleasure_Loop_Preprint_v0.4_Zhang_2026.pdf)
 - [LaTeX source](paper/preprint_v04/pleasure_loop_v04.tex)
 - [Source bundle with the PDF and computation](output/Pleasure_Loop_Preprint_v0.4_Source.zip)
@@ -44,7 +58,7 @@ The broader paper develops three stages: inherited evaluation; writable evaluati
 
 ## Computation and evidence
 
-The repository includes an exact deterministic sensitivity calculation over **960 supplied decision problems**. Among 480 matched open/frozen parameter blocks, 266 open-frontier cases uniquely select full initial deferral, compared with none in the frozen frontier. An independent enumeration checks 576 short-horizon cases covering 125,760 action paths, with no disagreements in optimal values or first choices.
+The v0.4 package includes an exact deterministic sensitivity calculation over **960 supplied decision problems**. Among 480 matched open/frozen parameter blocks, 266 open-frontier cases uniquely select full initial deferral, compared with none in the frozen frontier. An independent enumeration checks 576 short-horizon cases covering 125,760 action paths, with no disagreements in optimal values or first choices.
 
 These are results of an explicitly specified mathematical model. They do not measure the frequency of betrayal in real AI, establish permanent deferral, or test deployed agents' obedience. The reflective-agent experiment described in the paper is a proposal and has not been run.
 
@@ -57,4 +71,4 @@ Python's standard library is sufficient. No API key or paid model call is requir
 
 ## Status
 
-Working preprint v0.4, revised 19 October 2026. This repository is a research draft and reproducibility package; repository availability does not imply journal acceptance or peer review.
+This repository contains the December 2026 working preprint and the 19 October 2026 version (v0.4). Both are research drafts.
